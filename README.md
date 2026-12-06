@@ -24,31 +24,10 @@ pip install jwcrypto
 
 ## الكلمات اللي بتضيفها
 
-**160 عنصراً عربياً** (الدوال: 147، الثوابت: 13).
+**126 عنصراً عربياً** (الدوال: 126، الثوابت: 0).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
-| `جي_دبليو_كريبتو_تيستس_كوكبوك_كوكبوك_08_JWE_تيستس` | `jwcrypto.tests-cookbook.Cookbook08JWETests` | دالة |
-| `جي_دبليو_كريبتو_تيستس_كوكبوك_كوكبوك_08_JWE_تيستس_تيست_5_10_ينكريبتيون` | `jwcrypto.tests-cookbook.Cookbook08JWETests.test_5_10_encryption` | دالة |
-| `جي_دبليو_كريبتو_تيستس_كوكبوك_كوكبوك_08_JWE_تيستس_تيست_5_11_ينكريبتيون` | `jwcrypto.tests-cookbook.Cookbook08JWETests.test_5_11_encryption` | دالة |
-| `جي_دبليو_كريبتو_تيستس_كوكبوك_كوكبوك_08_JWE_تيستس_تيست_5_12_ينكريبتيون` | `jwcrypto.tests-cookbook.Cookbook08JWETests.test_5_12_encryption` | دالة |
-| `جي_دبليو_كريبتو_تيستس_كوكبوك_كوكبوك_08_JWE_تيستس_تيست_5_1_ينكريبتيون` | `jwcrypto.tests-cookbook.Cookbook08JWETests.test_5_1_encryption` | دالة |
-| `جي_دبليو_كريبتو_تيستس_كوكبوك_كوكبوك_08_JWE_تيستس_تيست_5_2_ينكريبتيون` | `jwcrypto.tests-cookbook.Cookbook08JWETests.test_5_2_encryption` | دالة |
-| `جي_دبليو_كريبتو_تيستس_كوكبوك_كوكبوك_08_JWE_تيستس_تيست_5_3_ينكريبتيون` | `jwcrypto.tests-cookbook.Cookbook08JWETests.test_5_3_encryption` | دالة |
-| `جي_دبليو_كريبتو_تيستس_كوكبوك_كوكبوك_08_JWE_تيستس_تيست_5_4_ينكريبتيون` | `jwcrypto.tests-cookbook.Cookbook08JWETests.test_5_4_encryption` | دالة |
-| `جي_دبليو_كريبتو_تيستس_كوكبوك_كوكبوك_08_JWE_تيستس_تيست_5_5_ينكريبتيون` | `jwcrypto.tests-cookbook.Cookbook08JWETests.test_5_5_encryption` | دالة |
-| `جي_دبليو_كريبتو_تيستس_كوكبوك_كوكبوك_08_JWE_تيستس_تيست_5_6_ينكريبتيون` | `jwcrypto.tests-cookbook.Cookbook08JWETests.test_5_6_encryption` | دالة |
-| `جي_دبليو_كريبتو_تيستس_كوكبوك_كوكبوك_08_JWE_تيستس_تيست_5_7_ينكريبتيون` | `jwcrypto.tests-cookbook.Cookbook08JWETests.test_5_7_encryption` | دالة |
-| `جي_دبليو_كريبتو_تيستس_كوكبوك_كوكبوك_08_JWE_تيستس_تيست_5_8_ينكريبتيون` | `jwcrypto.tests-cookbook.Cookbook08JWETests.test_5_8_encryption` | دالة |
-| `جي_دبليو_كريبتو_تيستس_كوكبوك_كوكبوك_08_JWE_تيستس_تيست_5_9_ينكريبتيون` | `jwcrypto.tests-cookbook.Cookbook08JWETests.test_5_9_encryption` | دالة |
-| `جي_دبليو_كريبتو_تيستس_كوكبوك_كوكبوك_08_JWS_تيستس` | `jwcrypto.tests-cookbook.Cookbook08JWSTests` | دالة |
-| `جي_دبليو_كريبتو_تيستس_كوكبوك_كوكبوك_08_JWS_تيستس_تيست_4_1_سيجنينج` | `jwcrypto.tests-cookbook.Cookbook08JWSTests.test_4_1_signing` | دالة |
-| `جي_دبليو_كريبتو_تيستس_كوكبوك_كوكبوك_08_JWS_تيستس_تيست_4_2_سيجنينج` | `jwcrypto.tests-cookbook.Cookbook08JWSTests.test_4_2_signing` | دالة |
-| `جي_دبليو_كريبتو_تيستس_كوكبوك_كوكبوك_08_JWS_تيستس_تيست_4_3_سيجنينج` | `jwcrypto.tests-cookbook.Cookbook08JWSTests.test_4_3_signing` | دالة |
-| `جي_دبليو_كريبتو_تيستس_كوكبوك_كوكبوك_08_JWS_تيستس_تيست_4_4_سيجنينج` | `jwcrypto.tests-cookbook.Cookbook08JWSTests.test_4_4_signing` | دالة |
-| `جي_دبليو_كريبتو_تيستس_كوكبوك_كوكبوك_08_JWS_تيستس_تيست_4_6_سيجنينج` | `jwcrypto.tests-cookbook.Cookbook08JWSTests.test_4_6_signing` | دالة |
-| `جي_دبليو_كريبتو_تيستس_كوكبوك_كوكبوك_08_JWS_تيستس_تيست_4_7_سيجنينج` | `jwcrypto.tests-cookbook.Cookbook08JWSTests.test_4_7_signing` | دالة |
-| `جي_دبليو_كريبتو_تيستس_كوكبوك_كوكبوك_08_JWS_تيستس_تيست_4_8_سيجنينج` | `jwcrypto.tests-cookbook.Cookbook08JWSTests.test_4_8_signing` | دالة |
 | `جي_دبليو_كريبتو_تيستس_ملدسا_تيست_MLDSA` | `jwcrypto.tests_mldsa.TestMLDSA` | دالة |
 | `جي_دبليو_كريبتو_تيستس_ملدسا_تيست_MLDSA_تيست_إنشاء_بري_مفاتيح_ملدسا` | `jwcrypto.tests_mldsa.TestMLDSA.test_create_priKeys_mldsa` | دالة |
 | `جي_دبليو_كريبتو_تيستس_ملدسا_تيست_MLDSA_تيست_إنشاء_بوب_مفاتيح_ملدسا` | `jwcrypto.tests_mldsa.TestMLDSA.test_create_pubKeys_mldsa` | دالة |
@@ -175,16 +154,3 @@ pip install jwcrypto
 | `جي_دبليو_كريبتو_كومون_ينفاليد_JWE_وبيراتيون` | `jwcrypto.common.InvalidJWEOperation` | دالة |
 | `جي_دبليو_كريبتو_كومون_ينفاليد_JWSE_ريج_وبيراتيون` | `jwcrypto.common.InvalidJWSERegOperation` | دالة |
 | `جي_دبليو_كريبتو_كومون_ينفاليد_JWSE_هيدير` | `jwcrypto.common.InvalidJWSEHeader` | دالة |
-| `جي_دبليو_كريبتو_تيستس_كوكبوك_AAD_5_10_1` | `jwcrypto.tests-cookbook.AAD_5_10_1` | ثابت |
-| `جي_دبليو_كريبتو_تيستس_كوكبوك_JWE_IV_5_10_2` | `jwcrypto.tests-cookbook.JWE_IV_5_10_2` | ثابت |
-| `جي_دبليو_كريبتو_تيستس_كوكبوك_JWE_IV_5_11_2` | `jwcrypto.tests-cookbook.JWE_IV_5_11_2` | ثابت |
-| `جي_دبليو_كريبتو_تيستس_كوكبوك_JWE_IV_5_12_2` | `jwcrypto.tests-cookbook.JWE_IV_5_12_2` | ثابت |
-| `جي_دبليو_كريبتو_تيستس_كوكبوك_JWE_IV_5_1_2` | `jwcrypto.tests-cookbook.JWE_IV_5_1_2` | ثابت |
-| `جي_دبليو_كريبتو_تيستس_كوكبوك_JWE_IV_5_2_2` | `jwcrypto.tests-cookbook.JWE_IV_5_2_2` | ثابت |
-| `جي_دبليو_كريبتو_تيستس_كوكبوك_JWE_IV_5_3_2` | `jwcrypto.tests-cookbook.JWE_IV_5_3_2` | ثابت |
-| `جي_دبليو_كريبتو_تيستس_كوكبوك_JWE_IV_5_4_2` | `jwcrypto.tests-cookbook.JWE_IV_5_4_2` | ثابت |
-| `جي_دبليو_كريبتو_تيستس_كوكبوك_JWE_IV_5_5_2` | `jwcrypto.tests-cookbook.JWE_IV_5_5_2` | ثابت |
-| `جي_دبليو_كريبتو_تيستس_كوكبوك_JWE_IV_5_6_2` | `jwcrypto.tests-cookbook.JWE_IV_5_6_2` | ثابت |
-| `جي_دبليو_كريبتو_تيستس_كوكبوك_JWE_IV_5_7_2` | `jwcrypto.tests-cookbook.JWE_IV_5_7_2` | ثابت |
-| `جي_دبليو_كريبتو_تيستس_كوكبوك_JWE_IV_5_8_2` | `jwcrypto.tests-cookbook.JWE_IV_5_8_2` | ثابت |
-| `جي_دبليو_كريبتو_تيستس_كوكبوك_JWE_IV_5_9_2` | `jwcrypto.tests-cookbook.JWE_IV_5_9_2` | ثابت |
