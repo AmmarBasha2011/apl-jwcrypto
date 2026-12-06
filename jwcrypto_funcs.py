@@ -9,27 +9,6 @@ Python كامل. كل عنصر يشير إلى كائن Python حقيقي في �
 import re
 
 JWCRYPTO_FUNCS = {
-    "جي_دبليو_كريبتو_تيستس_كوكبوك_كوكبوك_08_JWE_تيستس": "jwcrypto.tests-cookbook.Cookbook08JWETests",
-    "جي_دبليو_كريبتو_تيستس_كوكبوك_كوكبوك_08_JWE_تيستس_تيست_5_10_ينكريبتيون": "jwcrypto.tests-cookbook.Cookbook08JWETests.test_5_10_encryption",
-    "جي_دبليو_كريبتو_تيستس_كوكبوك_كوكبوك_08_JWE_تيستس_تيست_5_11_ينكريبتيون": "jwcrypto.tests-cookbook.Cookbook08JWETests.test_5_11_encryption",
-    "جي_دبليو_كريبتو_تيستس_كوكبوك_كوكبوك_08_JWE_تيستس_تيست_5_12_ينكريبتيون": "jwcrypto.tests-cookbook.Cookbook08JWETests.test_5_12_encryption",
-    "جي_دبليو_كريبتو_تيستس_كوكبوك_كوكبوك_08_JWE_تيستس_تيست_5_1_ينكريبتيون": "jwcrypto.tests-cookbook.Cookbook08JWETests.test_5_1_encryption",
-    "جي_دبليو_كريبتو_تيستس_كوكبوك_كوكبوك_08_JWE_تيستس_تيست_5_2_ينكريبتيون": "jwcrypto.tests-cookbook.Cookbook08JWETests.test_5_2_encryption",
-    "جي_دبليو_كريبتو_تيستس_كوكبوك_كوكبوك_08_JWE_تيستس_تيست_5_3_ينكريبتيون": "jwcrypto.tests-cookbook.Cookbook08JWETests.test_5_3_encryption",
-    "جي_دبليو_كريبتو_تيستس_كوكبوك_كوكبوك_08_JWE_تيستس_تيست_5_4_ينكريبتيون": "jwcrypto.tests-cookbook.Cookbook08JWETests.test_5_4_encryption",
-    "جي_دبليو_كريبتو_تيستس_كوكبوك_كوكبوك_08_JWE_تيستس_تيست_5_5_ينكريبتيون": "jwcrypto.tests-cookbook.Cookbook08JWETests.test_5_5_encryption",
-    "جي_دبليو_كريبتو_تيستس_كوكبوك_كوكبوك_08_JWE_تيستس_تيست_5_6_ينكريبتيون": "jwcrypto.tests-cookbook.Cookbook08JWETests.test_5_6_encryption",
-    "جي_دبليو_كريبتو_تيستس_كوكبوك_كوكبوك_08_JWE_تيستس_تيست_5_7_ينكريبتيون": "jwcrypto.tests-cookbook.Cookbook08JWETests.test_5_7_encryption",
-    "جي_دبليو_كريبتو_تيستس_كوكبوك_كوكبوك_08_JWE_تيستس_تيست_5_8_ينكريبتيون": "jwcrypto.tests-cookbook.Cookbook08JWETests.test_5_8_encryption",
-    "جي_دبليو_كريبتو_تيستس_كوكبوك_كوكبوك_08_JWE_تيستس_تيست_5_9_ينكريبتيون": "jwcrypto.tests-cookbook.Cookbook08JWETests.test_5_9_encryption",
-    "جي_دبليو_كريبتو_تيستس_كوكبوك_كوكبوك_08_JWS_تيستس": "jwcrypto.tests-cookbook.Cookbook08JWSTests",
-    "جي_دبليو_كريبتو_تيستس_كوكبوك_كوكبوك_08_JWS_تيستس_تيست_4_1_سيجنينج": "jwcrypto.tests-cookbook.Cookbook08JWSTests.test_4_1_signing",
-    "جي_دبليو_كريبتو_تيستس_كوكبوك_كوكبوك_08_JWS_تيستس_تيست_4_2_سيجنينج": "jwcrypto.tests-cookbook.Cookbook08JWSTests.test_4_2_signing",
-    "جي_دبليو_كريبتو_تيستس_كوكبوك_كوكبوك_08_JWS_تيستس_تيست_4_3_سيجنينج": "jwcrypto.tests-cookbook.Cookbook08JWSTests.test_4_3_signing",
-    "جي_دبليو_كريبتو_تيستس_كوكبوك_كوكبوك_08_JWS_تيستس_تيست_4_4_سيجنينج": "jwcrypto.tests-cookbook.Cookbook08JWSTests.test_4_4_signing",
-    "جي_دبليو_كريبتو_تيستس_كوكبوك_كوكبوك_08_JWS_تيستس_تيست_4_6_سيجنينج": "jwcrypto.tests-cookbook.Cookbook08JWSTests.test_4_6_signing",
-    "جي_دبليو_كريبتو_تيستس_كوكبوك_كوكبوك_08_JWS_تيستس_تيست_4_7_سيجنينج": "jwcrypto.tests-cookbook.Cookbook08JWSTests.test_4_7_signing",
-    "جي_دبليو_كريبتو_تيستس_كوكبوك_كوكبوك_08_JWS_تيستس_تيست_4_8_سيجنينج": "jwcrypto.tests-cookbook.Cookbook08JWSTests.test_4_8_signing",
     "جي_دبليو_كريبتو_تيستس_ملدسا_تيست_MLDSA": "jwcrypto.tests_mldsa.TestMLDSA",
     "جي_دبليو_كريبتو_تيستس_ملدسا_تيست_MLDSA_تيست_إنشاء_بري_مفاتيح_ملدسا": "jwcrypto.tests_mldsa.TestMLDSA.test_create_priKeys_mldsa",
     "جي_دبليو_كريبتو_تيستس_ملدسا_تيست_MLDSA_تيست_إنشاء_بوب_مفاتيح_ملدسا": "jwcrypto.tests_mldsa.TestMLDSA.test_create_pubKeys_mldsa",
@@ -159,19 +138,6 @@ JWCRYPTO_FUNCS = {
 }
 
 JWCRYPTO_CONSTS = {
-    "جي_دبليو_كريبتو_تيستس_كوكبوك_AAD_5_10_1": "jwcrypto.tests-cookbook.AAD_5_10_1",
-    "جي_دبليو_كريبتو_تيستس_كوكبوك_JWE_IV_5_10_2": "jwcrypto.tests-cookbook.JWE_IV_5_10_2",
-    "جي_دبليو_كريبتو_تيستس_كوكبوك_JWE_IV_5_11_2": "jwcrypto.tests-cookbook.JWE_IV_5_11_2",
-    "جي_دبليو_كريبتو_تيستس_كوكبوك_JWE_IV_5_12_2": "jwcrypto.tests-cookbook.JWE_IV_5_12_2",
-    "جي_دبليو_كريبتو_تيستس_كوكبوك_JWE_IV_5_1_2": "jwcrypto.tests-cookbook.JWE_IV_5_1_2",
-    "جي_دبليو_كريبتو_تيستس_كوكبوك_JWE_IV_5_2_2": "jwcrypto.tests-cookbook.JWE_IV_5_2_2",
-    "جي_دبليو_كريبتو_تيستس_كوكبوك_JWE_IV_5_3_2": "jwcrypto.tests-cookbook.JWE_IV_5_3_2",
-    "جي_دبليو_كريبتو_تيستس_كوكبوك_JWE_IV_5_4_2": "jwcrypto.tests-cookbook.JWE_IV_5_4_2",
-    "جي_دبليو_كريبتو_تيستس_كوكبوك_JWE_IV_5_5_2": "jwcrypto.tests-cookbook.JWE_IV_5_5_2",
-    "جي_دبليو_كريبتو_تيستس_كوكبوك_JWE_IV_5_6_2": "jwcrypto.tests-cookbook.JWE_IV_5_6_2",
-    "جي_دبليو_كريبتو_تيستس_كوكبوك_JWE_IV_5_7_2": "jwcrypto.tests-cookbook.JWE_IV_5_7_2",
-    "جي_دبليو_كريبتو_تيستس_كوكبوك_JWE_IV_5_8_2": "jwcrypto.tests-cookbook.JWE_IV_5_8_2",
-    "جي_دبليو_كريبتو_تيستس_كوكبوك_JWE_IV_5_9_2": "jwcrypto.tests-cookbook.JWE_IV_5_9_2",
 }
 
 IMPORT_MODULES = ['jwcrypto', 'jwcrypto.common', 'jwcrypto.jwa', 'jwcrypto.jwe', 'jwcrypto.jwk', 'jwcrypto.jws', 'jwcrypto.jwt', 'jwcrypto.tests-cookbook', 'jwcrypto.tests_mldsa']
