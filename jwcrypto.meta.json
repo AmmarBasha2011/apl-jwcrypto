@@ -1,0 +1,168 @@
+{
+ "lib": "jwcrypto",
+ "top": "jwcrypto",
+ "roots": [
+  "jwcrypto"
+ ],
+ "title": "مكتبة jwcrypto للغة APL",
+ "funcs": 126,
+ "consts": 0,
+ "dropped_for_unresolvable_path": [
+  {
+   "name": "جي_دبليو_كريبتو_تيستس_كوكبوك_كوكبوك_08_JWE_تيستس",
+   "path": "jwcrypto.tests-cookbook.Cookbook08JWETests"
+  },
+  {
+   "name": "جي_دبليو_كريبتو_تيستس_كوكبوك_كوكبوك_08_JWE_تيستس_تيست_5_10_ينكريبتيون",
+   "path": "jwcrypto.tests-cookbook.Cookbook08JWETests.test_5_10_encryption"
+  },
+  {
+   "name": "جي_دبليو_كريبتو_تيستس_كوكبوك_كوكبوك_08_JWE_تيستس_تيست_5_11_ينكريبتيون",
+   "path": "jwcrypto.tests-cookbook.Cookbook08JWETests.test_5_11_encryption"
+  },
+  {
+   "name": "جي_دبليو_كريبتو_تيستس_كوكبوك_كوكبوك_08_JWE_تيستس_تيست_5_12_ينكريبتيون",
+   "path": "jwcrypto.tests-cookbook.Cookbook08JWETests.test_5_12_encryption"
+  },
+  {
+   "name": "جي_دبليو_كريبتو_تيستس_كوكبوك_كوكبوك_08_JWE_تيستس_تيست_5_1_ينكريبتيون",
+   "path": "jwcrypto.tests-cookbook.Cookbook08JWETests.test_5_1_encryption"
+  },
+  {
+   "name": "جي_دبليو_كريبتو_تيستس_كوكبوك_كوكبوك_08_JWE_تيستس_تيست_5_2_ينكريبتيون",
+   "path": "jwcrypto.tests-cookbook.Cookbook08JWETests.test_5_2_encryption"
+  },
+  {
+   "name": "جي_دبليو_كريبتو_تيستس_كوكبوك_كوكبوك_08_JWE_تيستس_تيست_5_3_ينكريبتيون",
+   "path": "jwcrypto.tests-cookbook.Cookbook08JWETests.test_5_3_encryption"
+  },
+  {
+   "name": "جي_دبليو_كريبتو_تيستس_كوكبوك_كوكبوك_08_JWE_تيستس_تيست_5_4_ينكريبتيون",
+   "path": "jwcrypto.tests-cookbook.Cookbook08JWETests.test_5_4_encryption"
+  },
+  {
+   "name": "جي_دبليو_كريبتو_تيستس_كوكبوك_كوكبوك_08_JWE_تيستس_تيست_5_5_ينكريبتيون",
+   "path": "jwcrypto.tests-cookbook.Cookbook08JWETests.test_5_5_encryption"
+  },
+  {
+   "name": "جي_دبليو_كريبتو_تيستس_كوكبوك_كوكبوك_08_JWE_تيستس_تيست_5_6_ينكريبتيون",
+   "path": "jwcrypto.tests-cookbook.Cookbook08JWETests.test_5_6_encryption"
+  },
+  {
+   "name": "جي_دبليو_كريبتو_تيستس_كوكبوك_كوكبوك_08_JWE_تيستس_تيست_5_7_ينكريبتيون",
+   "path": "jwcrypto.tests-cookbook.Cookbook08JWETests.test_5_7_encryption"
+  },
+  {
+   "name": "جي_دبليو_كريبتو_تيستس_كوكبوك_كوكبوك_08_JWE_تيستس_تيست_5_8_ينكريبتيون",
+   "path": "jwcrypto.tests-cookbook.Cookbook08JWETests.test_5_8_encryption"
+  },
+  {
+   "name": "جي_دبليو_كريبتو_تيستس_كوكبوك_كوكبوك_08_JWE_تيستس_تيست_5_9_ينكريبتيون",
+   "path": "jwcrypto.tests-cookbook.Cookbook08JWETests.test_5_9_encryption"
+  },
+  {
+   "name": "جي_دبليو_كريبتو_تيستس_كوكبوك_كوكبوك_08_JWS_تيستس",
+   "path": "jwcrypto.tests-cookbook.Cookbook08JWSTests"
+  },
+  {
+   "name": "جي_دبليو_كريبتو_تيستس_كوكبوك_كوكبوك_08_JWS_تيستس_تيست_4_1_سيجنينج",
+   "path": "jwcrypto.tests-cookbook.Cookbook08JWSTests.test_4_1_signing"
+  },
+  {
+   "name": "جي_دبليو_كريبتو_تيستس_كوكبوك_كوكبوك_08_JWS_تيستس_تيست_4_2_سيجنينج",
+   "path": "jwcrypto.tests-cookbook.Cookbook08JWSTests.test_4_2_signing"
+  },
+  {
+   "name": "جي_دبليو_كريبتو_تيستس_كوكبوك_كوكبوك_08_JWS_تيستس_تيست_4_3_سيجنينج",
+   "path": "jwcrypto.tests-cookbook.Cookbook08JWSTests.test_4_3_signing"
+  },
+  {
+   "name": "جي_دبليو_كريبتو_تيستس_كوكبوك_كوكبوك_08_JWS_تيستس_تيست_4_4_سيجنينج",
+   "path": "jwcrypto.tests-cookbook.Cookbook08JWSTests.test_4_4_signing"
+  },
+  {
+   "name": "جي_دبليو_كريبتو_تيستس_كوكبوك_كوكبوك_08_JWS_تيستس_تيست_4_6_سيجنينج",
+   "path": "jwcrypto.tests-cookbook.Cookbook08JWSTests.test_4_6_signing"
+  },
+  {
+   "name": "جي_دبليو_كريبتو_تيستس_كوكبوك_كوكبوك_08_JWS_تيستس_تيست_4_7_سيجنينج",
+   "path": "jwcrypto.tests-cookbook.Cookbook08JWSTests.test_4_7_signing"
+  },
+  {
+   "name": "جي_دبليو_كريبتو_تيستس_كوكبوك_كوكبوك_08_JWS_تيستس_تيست_4_8_سيجنينج",
+   "path": "jwcrypto.tests-cookbook.Cookbook08JWSTests.test_4_8_signing"
+  },
+  {
+   "name": "جي_دبليو_كريبتو_تيستس_كوكبوك_AAD_5_10_1",
+   "path": "jwcrypto.tests-cookbook.AAD_5_10_1"
+  },
+  {
+   "name": "جي_دبليو_كريبتو_تيستس_كوكبوك_JWE_IV_5_10_2",
+   "path": "jwcrypto.tests-cookbook.JWE_IV_5_10_2"
+  },
+  {
+   "name": "جي_دبليو_كريبتو_تيستس_كوكبوك_JWE_IV_5_11_2",
+   "path": "jwcrypto.tests-cookbook.JWE_IV_5_11_2"
+  },
+  {
+   "name": "جي_دبليو_كريبتو_تيستس_كوكبوك_JWE_IV_5_12_2",
+   "path": "jwcrypto.tests-cookbook.JWE_IV_5_12_2"
+  },
+  {
+   "name": "جي_دبليو_كريبتو_تيستس_كوكبوك_JWE_IV_5_1_2",
+   "path": "jwcrypto.tests-cookbook.JWE_IV_5_1_2"
+  },
+  {
+   "name": "جي_دبليو_كريبتو_تيستس_كوكبوك_JWE_IV_5_2_2",
+   "path": "jwcrypto.tests-cookbook.JWE_IV_5_2_2"
+  },
+  {
+   "name": "جي_دبليو_كريبتو_تيستس_كوكبوك_JWE_IV_5_3_2",
+   "path": "jwcrypto.tests-cookbook.JWE_IV_5_3_2"
+  },
+  {
+   "name": "جي_دبليو_كريبتو_تيستس_كوكبوك_JWE_IV_5_4_2",
+   "path": "jwcrypto.tests-cookbook.JWE_IV_5_4_2"
+  },
+  {
+   "name": "جي_دبليو_كريبتو_تيستس_كوكبوك_JWE_IV_5_5_2",
+   "path": "jwcrypto.tests-cookbook.JWE_IV_5_5_2"
+  },
+  {
+   "name": "جي_دبليو_كريبتو_تيستس_كوكبوك_JWE_IV_5_6_2",
+   "path": "jwcrypto.tests-cookbook.JWE_IV_5_6_2"
+  },
+  {
+   "name": "جي_دبليو_كريبتو_تيستس_كوكبوك_JWE_IV_5_7_2",
+   "path": "jwcrypto.tests-cookbook.JWE_IV_5_7_2"
+  },
+  {
+   "name": "جي_دبليو_كريبتو_تيستس_كوكبوك_JWE_IV_5_8_2",
+   "path": "jwcrypto.tests-cookbook.JWE_IV_5_8_2"
+  },
+  {
+   "name": "جي_دبليو_كريبتو_تيستس_كوكبوك_JWE_IV_5_9_2",
+   "path": "jwcrypto.tests-cookbook.JWE_IV_5_9_2"
+  }
+ ],
+ "mods": [
+  "jwcrypto.common",
+  "jwcrypto.common.JWSEHeaderRegistry",
+  "jwcrypto.jwa",
+  "jwcrypto.jwa.JWA",
+  "jwcrypto.jwe",
+  "jwcrypto.jwe.JWE",
+  "jwcrypto.jwk",
+  "jwcrypto.jwk.JWK",
+  "jwcrypto.jwk.JWKSet",
+  "jwcrypto.jwk.UnimplementedAKPAlgorithm",
+  "jwcrypto.jwk.UnimplementedOKPCurveKey",
+  "jwcrypto.jws",
+  "jwcrypto.jws.JWS",
+  "jwcrypto.jws.JWSCore",
+  "jwcrypto.jwt",
+  "jwcrypto.jwt.JWT",
+  "jwcrypto.tests_mldsa",
+  "jwcrypto.tests_mldsa.TestMLDSA"
+ ]
+}
