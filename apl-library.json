@@ -1,18 +1,19 @@
 {
-  "name": "jwcrypto",
-  "version": "1.0.0",
-  "title": "مكتبة jwcrypto للغة APL",
-  "description": "مفاتيح JWK وتوقيعات JWS. كلمات عربية للغة APL تلف حزمة jwcrypto.",
-  "entry": "jwcrypto_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "jwcrypto"
-  ],
-  "keywords": [
-    "apl",
-    "arabic",
-    "jwcrypto"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-jwcrypto"
+ "name": "jwcrypto",
+ "version": "1.0.0",
+ "title": "مكتبة jwcrypto للغة APL",
+ "description": "مفاتيح JWK وتوقيعات JWS. كلمات عربية للغة APL تلف حزمة jwcrypto.",
+ "entry": "jwcrypto_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "jwcrypto"
+ ],
+ "keywords": [
+  "apl",
+  "arabic",
+  "jwcrypto"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-jwcrypto",
+ "package": "jwcrypto"
 }
